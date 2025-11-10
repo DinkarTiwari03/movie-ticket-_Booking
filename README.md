@@ -45,18 +45,7 @@ Please make sure to update tests as appropriate.
 <img src="img/screenshot/3.png">
 <img src="img/screenshot/4.png">
 <img src="img/screenshot/5.png">
-<img src="img/screenshot/6.png">
-<img src="img/screenshot/7.png">
-<img src="img/screenshot/8.png">
-<img src="img/screenshot/9.png">
-<img src="img/screenshot/10.png">
-<img src="img/screenshot/11.png">
-<img src="img/screenshot/13.png">
-<img src="img/screenshot/14.png">
-<img src="img/screenshot/15.png">
-<img src="database/ER.png">
 
 
-## Created By
-[aman05382](https://github.com/aman05382) [RoshanB392](https://github.com/RoshanB392) [Yadav99](https://github.com/Yadav99) [ramtekerohit](https://github.com/ramtekerohit)
+
 
